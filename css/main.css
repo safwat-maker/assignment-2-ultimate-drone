@@ -138,6 +138,9 @@ body{
     margin-bottom: 16px;
 }
 .highlight{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 60px;
     color: #8e51ff;
 }
 .description{
@@ -987,6 +990,7 @@ button i{
 }
 .visa{
     width: 73px;
+    margin-right: 0px;
 }
 
 
